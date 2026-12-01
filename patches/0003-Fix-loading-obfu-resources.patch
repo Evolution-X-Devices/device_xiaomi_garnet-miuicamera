@@ -1,16 +1,16 @@
-From a101281d0f46f8f9040fef7abfb14210812207b1 Mon Sep 17 00:00:00 2001
+From f0fe34791b1e585a8fc10ef239d72c3fa498a31d Mon Sep 17 00:00:00 2001
 From: AdarshGrewal <adarshgrewal@gmail.com>
 Date: Wed, 3 Jun 2026 18:18:58 +0530
 Subject: [PATCH 3/5] Fix loading obfu resources
 
 ---
- smali_classes4/v8/a.smali | 18 +++++++++++++++++-
+ smali_classes4/F8/a.smali | 18 +++++++++++++++++-
  1 file changed, 17 insertions(+), 1 deletion(-)
 
-diff --git a/smali_classes4/v8/a.smali b/smali_classes4/v8/a.smali
-index 82287efbe..b8d9aafac 100644
---- a/smali_classes4/v8/a.smali
-+++ b/smali_classes4/v8/a.smali
+diff --git a/smali_classes4/F8/a.smali b/smali_classes4/F8/a.smali
+index 58920625e..84667f5f8 100644
+--- a/smali_classes4/F8/a.smali
++++ b/smali_classes4/F8/a.smali
 @@ -166,7 +166,7 @@
  .end method
  
@@ -61,5 +61,5 @@ index 82287efbe..b8d9aafac 100644
      :try_start_3
      throw p0
 -- 
-2.54.0
+2.53.0
 
